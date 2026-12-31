@@ -5,6 +5,7 @@
 <p><strong>Computer Science student · Chattogram, Bangladesh</strong></p>
 
 <p>
+  <a href="https://shehjadnoor.github.io/CV-Project/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Website-0A7A42?style=for-the-badge" alt="My website" /></a>
   <a href="https://www.linkedin.com/in/shehjad-noor-587182230" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0D0D12?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://codeforces.com/profile/ShehjadNoor" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Codeforces-0D0D12?style=for-the-badge" alt="Codeforces" /></a>
   <a href="mailto:shehjadnoor47@gmail.com"><img src="https://img.shields.io/badge/Email-0D0D12?style=for-the-badge" alt="Email" /></a>
@@ -12,7 +13,7 @@
 
 </div>
 
-Hi, I'm Shehjad. I study Computer Science at Premier University and build web projects in my free time. Most of my work sits somewhere between web development and cybersecurity: small tools, CTF utilities, and a few playful apps made to be shared with friends.
+Hi, I'm Shehjad. My full CV lives at <a href="https://shehjadnoor.github.io/CV-Project/" target="_blank" rel="noopener noreferrer"><strong>shehjadnoor.github.io/CV-Project</strong></a> — don't trust it, verify it: the site checks my live projects in front of you. I study Computer Science at Premier University and build web projects in my free time. Most of my work sits somewhere between web development and cybersecurity: small tools, CTF utilities, and a few playful apps made to be shared with friends.
 
 ## About
 
