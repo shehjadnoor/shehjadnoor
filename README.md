@@ -13,7 +13,9 @@
 
 </div>
 
-Hi, I'm Shehjad. My full CV lives at <a href="https://shehjadnoor.github.io/CV-Project/" target="_blank" rel="noopener noreferrer"><strong>shehjadnoor.github.io/CV-Project</strong></a> — don't trust it, verify it: the site checks my live projects in front of you. I study Computer Science at Premier University and build web projects in my free time. Most of my work sits somewhere between web development and cybersecurity: small tools, CTF utilities, and a few playful apps made to be shared with friends.
+Hi, I'm Shehjad — a Computer Science student at Premier University, Chattogram. I build small web products people actually use, and I study how systems break so I can help keep them safe.
+
+**Website / CV:** <a href="https://shehjadnoor.github.io/CV-Project/" target="_blank" rel="noopener noreferrer"><strong>shehjadnoor.github.io/CV-Project</strong></a> — don't trust the CV, verify it. The site checks my live projects in front of you.
 
 ## About
 
